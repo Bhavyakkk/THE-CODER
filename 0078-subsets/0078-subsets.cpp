@@ -1,24 +1,25 @@
 class Solution {
 public:
-   
-   void getallsubsets(vector<int>& nums, vector<int>& ans, int i, vector<vector<int>> &allsubsets){
-    if(i==nums.size()){
-        allsubsets.push_back({ans});
-        return;
+
+    void getallsubset(vector<int>& nums, int i, vector<int>& ans,vector<vector<int>>& allsubset ){
+        if(i==nums.size()){
+            allsubset.push_back(ans);
+
+            return;
+        }
+        
+        ans.push_back(nums[i]);
+        getallsubset(nums,i+1,ans,allsubset);
+        
+        ans.pop_back();
+        getallsubset(nums,i+1,ans,allsubset);
     }
-    ans.push_back(nums[i]);
-    getallsubsets(nums,ans,i+1,allsubsets);
-
-    ans.pop_back();
-    getallsubsets(nums,ans,i+1,allsubsets);
-   }
-   
     vector<vector<int>> subsets(vector<int>& nums) {
-    vector<vector<int>> allsubsets;
-    vector<int> ans;
+        vector<vector<int>> allsubset;
+        vector<int> ans;
 
-    getallsubsets(nums,ans,0,allsubsets); 
+        getallsubset(nums,0,ans,allsubset);
 
-    return allsubsets;   
+        return allsubset;
     }
 };
