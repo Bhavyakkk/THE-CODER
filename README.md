@@ -20,6 +20,7 @@ I like to code
 | [0056-merge-intervals](https://github.com/Bhavyakkk/THE-CODER/tree/main/0056-merge-intervals/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Bhavyakkk/THE-CODER/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/Bhavyakkk/THE-CODER/tree/main/0075-sort-colors/) | Medium |
+| [0078-subsets](https://github.com/Bhavyakkk/THE-CODER/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Bhavyakkk/THE-CODER/tree/main/0079-word-search/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavyakkk/THE-CODER/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Bhavyakkk/THE-CODER/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
@@ -225,6 +226,7 @@ I like to code
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/Bhavyakkk/THE-CODER/tree/main/0078-subsets/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Bhavyakkk/THE-CODER/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -352,6 +354,7 @@ I like to code
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Bhavyakkk/THE-CODER/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Bhavyakkk/THE-CODER/tree/main/0022-generate-parentheses/) | Medium |
+| [0078-subsets](https://github.com/Bhavyakkk/THE-CODER/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Bhavyakkk/THE-CODER/tree/main/0079-word-search/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
