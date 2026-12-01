@@ -114,6 +114,7 @@ I like to code
 | [0025-reverse-nodes-in-k-group](https://github.com/Bhavyakkk/THE-CODER/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0203-remove-linked-list-elements](https://github.com/Bhavyakkk/THE-CODER/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Bhavyakkk/THE-CODER/tree/main/0206-reverse-linked-list/) | Easy |
+| [1922-count-good-numbers](https://github.com/Bhavyakkk/THE-CODER/tree/main/1922-count-good-numbers/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -187,6 +188,7 @@ I like to code
 | [0189-rotate-array](https://github.com/Bhavyakkk/THE-CODER/tree/main/0189-rotate-array/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/Bhavyakkk/THE-CODER/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Bhavyakkk/THE-CODER/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [1922-count-good-numbers](https://github.com/Bhavyakkk/THE-CODER/tree/main/1922-count-good-numbers/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
