@@ -11,6 +11,7 @@ I like to code
 | [0015-3sum](https://github.com/Bhavyakkk/THE-CODER/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/Bhavyakkk/THE-CODER/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Bhavyakkk/THE-CODER/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0039-combination-sum](https://github.com/Bhavyakkk/THE-CODER/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Bhavyakkk/THE-CODER/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Bhavyakkk/THE-CODER/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Bhavyakkk/THE-CODER/tree/main/0047-permutations-ii/) | Medium |
@@ -359,6 +360,7 @@ I like to code
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Bhavyakkk/THE-CODER/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Bhavyakkk/THE-CODER/tree/main/0022-generate-parentheses/) | Medium |
+| [0039-combination-sum](https://github.com/Bhavyakkk/THE-CODER/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Bhavyakkk/THE-CODER/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Bhavyakkk/THE-CODER/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/Bhavyakkk/THE-CODER/tree/main/0078-subsets/) | Medium |
