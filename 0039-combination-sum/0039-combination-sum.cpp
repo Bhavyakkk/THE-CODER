@@ -1,32 +1,33 @@
 class Solution {
 public:
+    void Backtracking(int idx, int target, vector<int>& arr,
+                      vector<vector<int>>& ans, vector<int>& ds) {
 
-set<vector<int>>s;
-
-void getallcombinations(vector<int> &arr, int idx, int tar, vector<vector<int>> &ans, vector<int> &combin){
-    if(idx==arr.size() || tar<0){
-        return;
-    }
-    if(tar==0){
-        if(s.find(combin)==s.end()){
-            ans.push_back(combin);
-            s.insert(combin);
+        if (idx == arr.size()) {
+            if (target == 0) {
+                ans.push_back(ds);
+            }
+            return;
         }
-        return;
+
+        if (arr[idx] <= target) {
+            ds.push_back(arr[idx]);
+
+            Backtracking(idx, target - arr[idx], arr, ans, ds);
+
+            ds.pop_back();
+        }
+
+        Backtracking(idx + 1, target, arr, ans, ds);
     }
-    combin.push_back(arr[idx]);
-    getallcombinations(arr,idx+1,tar-arr[idx],ans,combin);
-    getallcombinations(arr,idx,tar-arr[idx],ans,combin);
-    combin.pop_back();
 
-    getallcombinations(arr,idx+1,tar,ans,combin);
-}
-    vector<vector<int>> combinationSum(vector<int>& arr, int target) {
+    vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
+
         vector<vector<int>> ans;
-        vector<int> combin;
+        vector<int> ds;
 
-        getallcombinations(arr,0,target,ans,combin);
-        
+        Backtracking(0, target, candidates, ans, ds);
+
         return ans;
     }
 };
